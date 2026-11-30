@@ -1,10 +1,25 @@
 {
-  "name": "p2p-file-share",
+  "name": "directdrop",
   "version": "1.0.0",
-  "description": "Direct browser-to-browser large file sharing without cloud storage",
+  "description": "Peer-to-peer large file sharing (10GB+) directly between browsers using WebRTC and the File System Access API. Zero cloud storage.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
+  },
+  "keywords": [
+    "webrtc",
+    "p2p",
+    "file-transfer",
+    "file-sharing",
+    "socket.io",
+    "file-system-access-api",
+    "nodejs"
+  ],
+  "author": "<your-username>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<your-username>/directdrop.git"
   },
   "dependencies": {
     "express": "^4.19.2",
