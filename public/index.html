@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DirectDrop — P2P Large File Share</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>DirectDrop</h1>
+      <p class="subtitle">Send 10GB+ files directly browser-to-browser. Zero cloud storage.</p>
+    </header>
+
+    <section class="card">
+      <h2>1. Connect to Peer</h2>
+      <div class="row">
+        <input id="roomInput" type="text" placeholder="Enter Room ID (e.g., studio-42)" value="room1" />
+        <button id="joinBtn" class="primary">Join Room</button>
+      </div>
+      <p id="status" class="status">Status: Not connected</p>
+    </section>
+
+    <section class="card hidden" id="senderBox">
+      <h2>2. Send a File</h2>
+      <div class="row">
+        <input id="fileInput" type="file" />
+        <button id="sendBtn" class="primary" disabled>Offer File</button>
+      </div>
+    </section>
+
+    <section class="card hidden" id="receiverBox">
+      <h2>Incoming File</h2>
+      <p id="incomingInfo" class="file-meta"></p>
+      <button id="acceptBtn" class="primary">Accept &amp; Save to Disk</button>
+    </section>
+
+    <section class="card">
+      <div class="progress-header">
+        <span id="progressLabel">Progress: 0%</span>
+        <span id="speedLabel" class="muted">0 MB/s</span>
+      </div>
+      <progress id="progressBar" value="0" max="100"></progress>
+      <div class="row controls">
+        <button id="pauseBtn" disabled>Pause</button>
+        <button id="resumeBtn" disabled>Resume</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
